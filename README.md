@@ -1,64 +1,16 @@
-# 💪 FitForge – Build Your Better Self
+# React + Vite
 
-FitForge is a fitness web application built using ReactJS that helps users calculate their BMI, track daily calorie requirements, and get AI-powered fitness guidance through API integration.
+This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
-## 🚀 Features
+Currently, two official plugins are available:
 
-- **BMI Calculator:** Calculate Body Mass Index using height and weight.
-- **Calorie Calculator:** Estimate daily calorie requirements.
-- **AI Fitness Assistant:** Get AI-powered fitness guidance through API integration.
-- **Responsive Design:** Simple and user-friendly interface.
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## 🛠️ Technologies Used
+## React Compiler
 
-- ReactJS
-- JavaScript
-- HTML5
-- CSS3
-- API Integration
-- Google Gemini API
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## 📂 Project Modules
+## Expanding the Oxlint configuration
 
-- Home
-- BMI Calculator
-- Calories
-- AI Fitness Assistant
-- Result
-
-## ⚙️ Installation and Setup
-
-**1. Clone the repository**
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
-
-**2. Navigate to the project folder**
-
-```bash
-cd FitForge
-```
-
-**3. Install dependencies**
-
-```bash
-npm install
-```
-
-**4. Start the development server**
-
-```bash
-npm run dev
-```
-
-## 🎯 Project Objective
-
-To provide an interactive fitness platform that helps users understand their fitness requirements and receive AI-powered fitness guidance.
-
-## 👨‍💻 Developer
-
-**Mohanakrishnan V**
-
-- GitHub: https://github.com/mohanakrishnan45
-- Portfolio: https://mohanakrishnan-portfolio.netlify.app/
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
